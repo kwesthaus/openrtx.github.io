@@ -4,7 +4,6 @@ OpenRTX is currently in active development. There will be bugs as we prioritize 
 
 ## Upcoming Milestones
 
-- Firmware release v0.5.0 with persistence of settings and radio state on all the devices
 - Backup and restore of external flash memory
 - Codeplug support for FM and M17 operating modes
 
@@ -17,7 +16,7 @@ OpenRTX is currently in active development. There will be bugs as we prioritize 
 
 ## Current Support
 
-**Last updated: 2026 October 14**
+**Last updated: 2026 December 19**
 
 ### Legend
 
@@ -73,7 +72,7 @@ OpenRTX is currently in active development. There will be bugs as we prioritize 
 | Tytera MD-9600                                 |❌    | ❌    | N/A   | ❌     | ❌     | ❌      | ❌      | ❌     | ❌     | ❌      |
 | Lilygo T-TWR plus                              |✅    | ✅    | N/A   | ❌     | ❌     | ❌      | ❌      | N/A    | N/A    | N/A     |
 | Talkpod A36plus                                |✅    | ✅    | 🟡    | ❌     | ❌     | ❌      | ❌      | N/A    | N/A    | N/A     |
-| Retevis C62                                    |✅    | ❌    | N/A   | ❌     | ❌     | ❌      | ❌      | ❌     | ❌     | ❌      |
+| Retevis C62                                    |✅    | ✅    | N/A   | ❌     | ❌     | ❌      | ❌      | ❌     | ❌     | ❌      |
 | Tytera MD-UV380 Plus / MD-UV390 Plus           |?     | ?     | ?     | ?      | ?      | ?       | ?       | ?      | ?      | ?       |
 | Lilygo T-TWR plus v2.1                         |?     | ?     | ?     | ?      | ?      | ?       | ?       | ?      | ?      | ?       |
 | Ailunce HD2                                    |?     | ?     | ?     | ?      | ?      | ?       | ?       | ?      | ?      | ?       |
